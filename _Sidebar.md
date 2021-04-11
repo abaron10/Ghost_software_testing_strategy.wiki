@@ -1,5 +1,5 @@
 #### Modelo conceptual
-* [Modelo conceptual Andrés Fernando](Modelo-conceptual-Andrés-Fernando)
+* [Modelo conceptual Andrés Fernando](Modelo GUI del sistema)
 * [Modelo conceptual Félix Edilson](Modelo-conceptual-Félix-Edilson)
 * [Modelo conceptual unificado](Modelo-conceptual-unificado)
 ------------
