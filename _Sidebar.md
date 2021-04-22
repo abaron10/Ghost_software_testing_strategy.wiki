@@ -1,7 +1,10 @@
 #### Modelos del sistema
+* [Modelo de Arquitectura](Modelo-de-Arquitectura)
+* [Modelo de contexto](Modelo-contexto)
 * [Modelo GUI](Modelo-GUI-del-sistema.)
 * [Modelo de dominio](Modelo-de-dominio)
-* [Modelo de contexto](Modelo-contexto)
+
+
 ------------
 #### Bugs reportados del sistema
 * [Error al devolver la pagina luego de ingresar credenciales erróneas.](https://github.com/abaron10/IncidenciasGhost/issues/1)
