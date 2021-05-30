@@ -18,4 +18,6 @@
 |Cypress|E2E|[Cypress](Cypress)|
 |Backstop JS|Vre|[Backstop JS](Backstop.JS)|
 |Resemble JS|Vre|[Resemble JS](Resemble-JS)|
+|Mockaroo| Pool de datos|[Resemble JS](Mockaroo)|
+|Faker| Pool de datos|[Resemble JS](Faker-JS)|
 
