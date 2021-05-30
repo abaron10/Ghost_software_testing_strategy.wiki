@@ -2,9 +2,10 @@ Faker.js: genera cantidades masivas de datos falsos, esta libreria se encuentra 
 
 Esta herramienta permite generar un pool de datos en diferentes formatos, como: database, datatype. company, date, fake, finanzas internet, texto, música, teléfono, música. Es totalmente gratuita y permite generar datos en ejecución. Para mas información de Faker en javascript visite: https://github.com/Marak/faker.js
 
-Pros:
-1. La generación de datos es directa , simplemente se necesita invocar la librería, sin desarrollos adicionales.
-2. Variedad de ejemplos de generación de datos para hacer las pruebas más eficientes.
+# Pros:
+-La generación de datos es directa , simplemente se necesita invocar la librería, sin desarrollos adicionales.
+-Variedad de ejemplos de generación de datos para hacer las pruebas más eficientes.
 
-Contras:
-1. Los datos generados son muy genericos y puede que no apliquen para todos los escenarios de pruebas que son mas especificos.
+# Contra:
+-Los datos generados son muy genericos y puede que no apliquen para todos los escenarios de pruebas que son mas específicos.
+-No se tiene certeza de que dato fue el que genero el fallo m¡, ya que esta generación es aleatoria.
