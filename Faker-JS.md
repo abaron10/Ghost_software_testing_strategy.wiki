@@ -1,0 +1,3 @@
+Faker.js: genera cantidades masivas de datos falsos, esta libreria se encuentra disponible en una gran variadad de lenguajes como js, python entre otros.
+
+Esta herramienta permite generar un pool de datos en diferentes formatos, como: database, datatype. company, date, fake, finanzas internet, texto, música, teléfono, música. Es totalmente gratuita y permite generar datos en ejecución. Para mas información de Faker en javascript visite: https://github.com/Marak/faker.js
