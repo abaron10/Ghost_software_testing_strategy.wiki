@@ -6,10 +6,10 @@ Esta herramienta permite generar un pool de datos en diferentes formatos, como: 
 
 # Pros:
 
--La generación de datos es directa , simplemente se necesita invocar la librería, sin desarrollos adicionales.
--Variedad de ejemplos de generación de datos para hacer las pruebas más eficientes.
+- La generación de datos es directa , simplemente se necesita invocar la librería, sin desarrollos adicionales.
+- Variedad de ejemplos de generación de datos para hacer las pruebas más eficientes.
 
 # Contra:
 
--Los datos generados son muy genéricos y puede que no apliquen para todos los escenarios de pruebas que son mas específicos.
--No se tiene certeza de que dato fue el que genero el fallo, ya que esta generación es aleatoria.
+- Los datos generados son muy genéricos y puede que no apliquen para todos los escenarios de pruebas que son mas específicos.
+- No se tiene certeza de que dato fue el que genero el fallo, ya que esta generación es aleatoria.
