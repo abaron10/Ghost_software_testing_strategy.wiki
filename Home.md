@@ -4,6 +4,10 @@
 | Nombre                | Correo                     |
 |-----------------------|----------------------------|
 | Andrés Fernando Barón | af.baron10@uniandes.edu.co |
+| Johan Fernando Carvajal | j.carvajalm@uniandes.edu.coo |
+| Andrés Salas | a.salasr@uniandes.edu.co |
+| Jhonatan Segura| js.segura@uniandes.edu.co |
+
 
 
 ### Análisis de las herramientas utilizadas en este proyecto
